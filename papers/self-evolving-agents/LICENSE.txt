@@ -1,0 +1,4 @@
+原作：Xiaoyin Chen, Yizheng Huang, Yinglun Xu, Ziyun Zhao, Emmett McQuinn, Julie Liu and Hope Yao. Are Self-Evolving Agents Continual Learners? arXiv:2610.25858v1 (2026-10-19).
+原始版本：https://arxiv.org/abs/2610.25858v1
+© 2026 Google. All rights reserved（原 PDF 权利声明原文保留）。该具体 arXiv 版本的许可链接指向 CC BY 4.0，允许在许可范围内共享和改编；以法律文本为准：https://creativecommons.org/licenses/by/4.0/legalcode
+中文翻译、重排及图注译文为非官方 AI 辅助改编。原作者未参与审校或背书。原图保留英文图内标记。复用须保留署名、版权、来源、许可和修改说明。第三方材料与字体见 THIRD_PARTY_NOTICES.md 和 FONT_LICENSES.txt。
