@@ -22,6 +22,7 @@
 | [Chain-of-Thought Prompting](papers/chain-of-thought/) | 公开译本，56 页，含定点删节 | 论文/译文 CC BY 4.0；第三方材料 MIT / Apache 2.0 |
 | [AdaCD / Please Refuse to Answer Me!](papers/adacd/) | 公开审校译本，30 页，图标省略及重绘详见说明 | 论文/译文与 XSTest 样例 CC BY 4.0；字体 OFL 1.1 |
 | [Are Self-Evolving Agents Continual Learners?](papers/self-evolving-agents/) | 中文译文，20 页，正文、附录、公式与图表 | CC BY 4.0 |
+| [Concord / When Agent Context Goes Stale](papers/concord/) | 中文译文，10 页，正文、公式、图表 | 论文/译文 CC BY 4.0；图 3 基准样例 CC BY-SA 4.0 |
 
 ## 使用说明
 

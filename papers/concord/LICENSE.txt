@@ -1,0 +1,5 @@
+原作：Yingying Liu, Junzhou Fang, Chenxiong Qian. When Agent Context Goes Stale: Incoherence in Volatile Agent Context. arXiv:2610.05281v2 (2026-10-06).
+原作链接：https://arxiv.org/abs/2610.05281v2
+论文及可许可内容的中文翻译、重排及图注翻译：CC BY 4.0，法律文本：https://creativecommons.org/licenses/by/4.0/legalcode
+来源于 HotpotQA 的独立材料（图 3 中的基准示例）：CC BY-SA 4.0，法律文本：https://creativecommons.org/licenses/by-sa/4.0/legalcode
+原作署名及版权保留。非官方 AI 辅助译本，未经原作者审校或背书。本译本不重新许可第三方内容与字体。具体范围和来源见 THIRD_PARTY_NOTICES.md 与 FONT_LICENSES.txt。
