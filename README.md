@@ -24,6 +24,8 @@
 | [Are Self-Evolving Agents Continual Learners?](papers/self-evolving-agents/) | 中文译文，20 页，正文、附录、公式与图表 | CC BY 4.0 |
 | [Concord / When Agent Context Goes Stale](papers/concord/) | 中文译文，10 页，正文、公式、图表 | 论文/译文 CC BY 4.0；图 3 基准样例 CC BY-SA 4.0 |
 
+| [RevPropBench / What Else Needs Fixing?](papers/revpropbench/) | 中文译文，17 页，正文、附录、图表与提示 | CC BY 4.0 |
+
 ## 使用说明
 
 - 这些是 dot 制作的 AI 辅助非官方译文，原作者未审校或背书。译文可能有误，应结合原文阅读。

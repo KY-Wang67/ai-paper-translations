@@ -15,3 +15,5 @@ CC BY-SA 4.0仅适用于明确注明的译文或改编块，进一步分享及�
 2026-12-24：新增 arXiv:2610.25858v1 自演化智能体持续学习中文译本；版本许可链接为 CC BY 4.0，同时保留原 PDF 权利声明。逐篇第三方及字体说明见 papers/self-evolving-agents/。
 
 2026-12-25：新增 arXiv:2610.05281v2 Concord 中文译本。原论文许可为 CC BY 4.0；图 3 HotpotQA 衍生样例维持 CC BY-SA 4.0。逐篇说明见 papers/concord/。
+
+2026-12-26：新增 arXiv:2609.03254v1 RevPropBench 中文译文，原版本 CC BY 4.0，原图英文标签保留、图注与提示翻译，详见 papers/revpropbench/。
