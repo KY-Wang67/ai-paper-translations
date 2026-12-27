@@ -17,3 +17,5 @@ CC BY-SA 4.0仅适用于明确注明的译文或改编块，进一步分享及�
 2026-12-25：新增 arXiv:2610.05281v2 Concord 中文译本。原论文许可为 CC BY 4.0；图 3 HotpotQA 衍生样例维持 CC BY-SA 4.0。逐篇说明见 papers/concord/。
 
 2026-12-26：新增 arXiv:2609.03254v1 RevPropBench 中文译文，原版本 CC BY 4.0，原图英文标签保留、图注与提示翻译，详见 papers/revpropbench/。
+
+2026-12-27：新增 ACL 2026 Short Papers 10.18653/v1/2026.acl-short.16 锚定效应与置信度译文。根据 ACL Anthology 版权政策适用 CC BY 4.0；表 1 简短示例中文转述，原图英文标签保留。详见 papers/anchoring-confidence/。

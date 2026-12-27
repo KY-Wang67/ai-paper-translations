@@ -23,8 +23,8 @@
 | [AdaCD / Please Refuse to Answer Me!](papers/adacd/) | 公开审校译本，30 页，图标省略及重绘详见说明 | 论文/译文与 XSTest 样例 CC BY 4.0；字体 OFL 1.1 |
 | [Are Self-Evolving Agents Continual Learners?](papers/self-evolving-agents/) | 中文译文，20 页，正文、附录、公式与图表 | CC BY 4.0 |
 | [Concord / When Agent Context Goes Stale](papers/concord/) | 中文译文，10 页，正文、公式、图表 | 论文/译文 CC BY 4.0；图 3 基准样例 CC BY-SA 4.0 |
-
 | [RevPropBench / What Else Needs Fixing?](papers/revpropbench/) | 中文译文，17 页，正文、附录、图表与提示 | CC BY 4.0 |
+| [Anchoring Depends on Confidence and Post-Training](papers/anchoring-confidence/) | ACL 2026 正式版中文译文，7 页，正文与附录 | CC BY 4.0 |
 
 ## 使用说明
 
