@@ -25,6 +25,7 @@
 | [Concord / When Agent Context Goes Stale](papers/concord/) | 中文译文，10 页，正文、公式、图表 | 论文/译文 CC BY 4.0；图 3 基准样例 CC BY-SA 4.0 |
 | [RevPropBench / What Else Needs Fixing?](papers/revpropbench/) | 中文译文，17 页，正文、附录、图表与提示 | CC BY 4.0 |
 | [Anchoring Depends on Confidence and Post-Training](papers/anchoring-confidence/) | ACL 2026 正式版中文译文，7 页，正文与附录 | CC BY 4.0 |
+| [Is That Your Final Answer?](papers/selective-qa/) | ACL 2025 正式版中文译文，11 页，正文、附录、公式与 10 幅图 | CC BY 4.0 |
 
 ## 使用说明
 
