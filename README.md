@@ -27,6 +27,8 @@
 | [Anchoring Depends on Confidence and Post-Training](papers/anchoring-confidence/) | ACL 2026 正式版中文译文，7 页，正文与附录 | CC BY 4.0 |
 | [Is That Your Final Answer?](papers/selective-qa/) | ACL 2025 正式版中文译文，11 页，正文、附录、公式与 10 幅图 | CC BY 4.0 |
 
+| [Confidence Leaps in LLM Reasoning](papers/confidence-leaps/) | EACL 2026 正式版公开删节中文译文，13 页，正文、28 幅图、两表及附录 | CC BY 4.0；附录 F 第三方题干及推理记录省略 |
+
 ## 使用说明
 
 - 这些是 dot 制作的 AI 辅助非官方译文，原作者未审校或背书。译文可能有误，应结合原文阅读。
