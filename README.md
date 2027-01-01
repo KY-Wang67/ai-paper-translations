@@ -30,6 +30,8 @@
 | [Evaluating Large Reasoning Models on Belief Revision](papers/belief-revision/) | AACL-IJCNLP 2026 正式版中文译读，18 页；正文与附录说明、10 表及 13 图原文 | CC BY 4.0 |
 | [Confidence as a Tie-Breaker](papers/hedging-judge/) | ACL 2026 SRW 正式版中文译文，12 页，正文、4 表、5 图、算法及参考文献 | CC BY 4.0 |
 
+| [Confidence-Driven Multi-Scale Model Selection](papers/confidence-routing/) | Findings EACL 2026 中文译文，14 页，正文、附录 A–I、15 表、6 公式、图 1 文字重绘及译注 | CC BY 4.0 |
+
 ## 使用说明
 
 - 这些是 dot 制作的 AI 辅助非官方译文，原作者未审校或背书。译文可能有误，应结合原文阅读。

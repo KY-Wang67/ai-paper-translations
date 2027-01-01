@@ -27,3 +27,5 @@ CC BY-SA 4.0仅适用于明确注明的译文或改编块，进一步分享及�
 2026-12-30：新增 AACL-IJCNLP 2026 Short Papers 10.18653/2026.aacl-short.46 信念修正能力评估中文译读版。ACL Anthology 正式论文适用 CC BY 4.0；作者正文与附录说明翻译，图表及参考文献原文保存，提示词中文说明；未复制数据集和代码。详见 papers/belief-revision/。
 
 2026-12-31：新增 ACL 2026 SRW 10.18653/v1/2026.acl-srw.33 审慎措辞与裁判偏差中文译文。ACL Anthology 正式论文适用 CC BY 4.0；作者正文、四表、算法、图注翻译，五幅图保留原样，参考文献重新排版，未单独复制数据集或代码。详见 papers/hedging-judge/。
+
+2027-01-01：新增 Findings EACL 2026 10.18653/v1/2026.findings-eacl.90 置信度驱动多尺度模型选择中文译文。ACL Anthology 正式论文适用 CC BY 4.0；图1以文字重绘，未复制模型商标；15张表与公式保留，译注独立于正文；不包含第三方数据集或代码。详见 papers/confidence-routing/。
