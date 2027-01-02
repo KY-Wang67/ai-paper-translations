@@ -32,6 +32,8 @@
 
 | [Confidence-Driven Multi-Scale Model Selection](papers/confidence-routing/) | Findings EACL 2026 中文译文，14 页，正文、附录 A–I、15 表、6 公式、图 1 文字重绘及译注 | CC BY 4.0 |
 
+| [Epistemic Erosion](papers/epistemic-erosion/) | AACL-IJCNLP 2026 中文译文，30 页，正文与附录 A–S、20 表、公式及图表、独立译注 | CC BY 4.0 |
+
 ## 使用说明
 
 - 这些是 dot 制作的 AI 辅助非官方译文，原作者未审校或背书。译文可能有误，应结合原文阅读。
